@@ -46,6 +46,10 @@ The frame count comes from ESP32-to-FPGA transfer telemetry on that installed ba
 
 The ESP32 demo profile built with ESP-IDF v5.3.4. The launcher compiled with GBDK-2020 4.5.0, passed its host mailbox tests, and booted in Game Boy and Game Boy Color emulation. FPGA source preparation and Gowin synthesis passed. The Gowin V1.9.12.04-1 run on macOS stalled during placement, so place-and-route and timing for this source release remain unverified.
 
+## Sunwarden
+
+Sunwarden has a standalone browser build and a local multiplayer setup. Its handheld Expedition mode requires the separate Sunwarden firmware integration. [Sunwarden game source](https://github.com/theChristopher16/sunwarden)
+
 ## License and credits
 
 Orbit builds on ModRetro's open-source firmware, the Gameboy_MiSTer core, and the Chromatic Home mailbox and radio work. See [NOTICE.md](NOTICE.md) for pinned sources, attribution, and component licenses, and [COPYING](COPYING) for the GPL text.
